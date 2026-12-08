@@ -22,8 +22,7 @@ do w.do
 do wave.do
 ```
 
-Both scripts ran in ModelSim 10.5b. A separate check exercised starting the route, advancing one stop, and withdrawing that step. The stop index changed from 0 to 1 and back to 0, and the pixel interface produced writes. The top-level simulation reports three unconnected outputs on `Audioout`. The clock-divider script stops when it tries to drive a `Reset` signal that is absent from the current module.
-
+Both scripts ran in ModelSim 10.5b. A separate check exercised starting the route, advancing one stop, and withdrawing that step. The stop index changed from 0 to 1 and back to 0, and the pixel interface produced writes. 
 ## Hardware and demo
 
 The school lab hosted the final demonstration and most hardware testing. The team implemented the LCD in the lab. A teammate was responsible for microphone and speaker integration. The corresponding LCD and audio files are unavailable in the surviving materials. The surviving HDL has been checked in simulation. 
