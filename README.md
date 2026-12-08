@@ -26,7 +26,7 @@ Both scripts ran in ModelSim 10.5b. A separate check exercised starting the rout
 
 ## Hardware and demo
 
-The school lab hosted the final demonstration and most hardware testing. The team implemented the LCD in the lab. A teammate was responsible for microphone and speaker integration. The corresponding LCD and audio files are unavailable in the surviving materials, and keyboard integration remains unconfirmed. The surviving HDL has been checked in simulation. A fresh Quartus build for the DE1-SoC remains unverified.
+The school lab hosted the final demonstration and most hardware testing. The team implemented the LCD in the lab. A teammate was responsible for microphone and speaker integration. The corresponding LCD and audio files are unavailable in the surviving materials. The surviving HDL has been checked in simulation. 
 
 The local `archive/` folder contains the original project proposal, architecture drawings, presentation notes, draft HDL, and references for the DE1-SoC board wiring. The proposal documents the original design and the team's planned responsibilities.
 
